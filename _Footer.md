@@ -1,8 +1,5 @@
 Kevin Wong, Ryota Seki, John Bigornia, Calvan Liang
-Professor Endicott-Popovsky
-ICS 427 Assignment 1
-01 January 2021
-Assignment 1 Report
+
 . INTRODUCTION
 Team Name
 Team: Local Kine Grinds 
