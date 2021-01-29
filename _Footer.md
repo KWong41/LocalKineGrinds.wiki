@@ -1,7 +1,3 @@
-Kevin Wong, Ryota Seki, John Bigornia, Calvan Liang
-
-. INTRODUCTION
-
 Team: Local Kine Grinds 
 
 Team Member List
