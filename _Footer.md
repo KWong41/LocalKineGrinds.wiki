@@ -1,18 +1,26 @@
 Kevin Wong, Ryota Seki, John Bigornia, Calvan Liang
 
 . INTRODUCTION
-Team Name
+
 Team: Local Kine Grinds 
+
 Team Member List
+
 Kevin Wong, Ryota Seki, John Bigornia, Calvan Liang
+
 Application Title, Description and Functional Requirements Specification
-Keep the functionality simple i.e. limit the scope since project time is limited.
+
 The web application will involve a simple login and password functionality in ReactJS (basically Javascript and HTML in one language).  This will entail usernames and passwords that do not share PII (Personally Identifiable Information).  Eventually when everything is finalized, this project should be built like Fort Knox (impossible to penetrate).
+
 Type of program e.g. Browser Extension, Web Application, ..etc
+
 Web Application with a security extension in ReactJS and Node.js.  Possibly able to be used for browsers too
+
 Development Tools
+
 At this stage the only tools documented will be the selected development language and possibly an IDE but no other tools. You will add more tools in this section as we go.
 IntelliJ Professional edition, Github, Command Line/Terminal, Computer/Laptop, Javascript, HTML/CSS, React, Semantic UI, Node.JS
+
 B. REQUIREMENTS
 Security and Privacy Requirements: 
 Establish and define your security and privacy requirements for your program.
@@ -25,23 +33,31 @@ Quality Gates (or Bug Bars):
 Define levels of security and privacy for your program.
 Here are some samples:privacy, security. Your security gates/bug bars do not have to be as complex, but you should choose which situations would apply to your program.
 		In the security and privacy requirements section, this is how we may be able to implement our ideas from a requirement to specify a working function for our project.
-		Level 0 - No Security.  Public access.  
+
+Level 0 - No Security.  Public access.  
 No use of sensitive information or PII data accessible anywhere
+
 Level 1 - Lowest Security, any joe-schmoe can access this data, public access.
 No use of sensitive data but possible access to PII
+
 Level 2 - Mid Security, anyone that has access to an authenticated username and password may access this data, user/client access.
 Only sensitive data relevant to the user/client only
+
 Level 3 - High Security, anyone that has authenticated access requiring token authentication and a username and password may access this data, Administrative access.
 Nearly full user access of sensitive data
+
 Level 4 - Critical Security, highest level access authentication.  Administrative and Client/user based access.
 Full user access of sensitive information and PII data.  100% user privileges.
 Highest security level.  The “fort knox” of security.  Nearly impenetrable.
 Editor access.  Able to change user data information or PII information levels to avoid fraud
+
 Risk Assessment Plan for Security and Privacy:
+
 Determine how you will assess security and privacy and which parts of your program need threat modeling and security reviews. Here is a template example.
 By developing a risk assessment task oriented template to see if the project is doing what it’s supposed to be doing without the risk of damage from vulnerabilities.  For example, if you are uploading a file, ensure that this file is not able to generate an attack from a hacker.
 Security review will be conducted in the event the project is compromised due to vulnerabilities or other outsider threats
 https://docs.google.com/spreadsheets/d/1120eU6o1NT_tKWytwXOKIMFdsSlSDFUXxZL7NdkrWqg/edit?usp=sharing
+
 C. DESIGN
 Design Requirements: 
 Decide on a set of design requirements. Look back to the privacy and security requirements in section B part 1 as well as the functionality described in section A part 3. What design features should you implement to make sure that you meet those functional and security requirements as specified?
@@ -57,21 +73,22 @@ Determine privilege levels for your users and perform an attack surface analysis
 The privilege levels being determined will be based on what each user will need to keep the project functioning at no risk of a data breach or vulnerability.  
 An attack surface analysis is basically an evaluation or test to find out which parts of the system need to be tested to keep the project secure and free from vulnerabilities.  I believe the Risk Assessment report will do just fine to maintain security and lower vulnerabilities for our current project.
 Since this is the first version of your program, compile a list of vulnerabilities from a similar program that could apply to yours. Using a similar program as a vulnerability reference will give you an idea of how your program may be vulnerable. Consider the ways a malicious user may attempt to exploit the code or other aspects of the program.
+
 List of vulnerabilities that could apply to our program:
- Buffer Overflow
-SQL Injection (if and when we use a database implementation)
-Forgery of a username and password (phishing takeovers) using an email or simply stolen data or credentials.
-REST API data breach attempts (basically, by writing functioning code in the URL bar as input, you can get projects to output data in relation to whatever the REST API is using as JSON data or database data
-Threat Modeling: 
-Create a threat model for your program.
-You may use the SDL threat modeling tool, but you are not required to.
-Your threat model should contain a graphic representation of all the information in your program and how it is all connected (a data flow diagram (DFD)).
-Add privilege boundaries to your diagram and categorize your possible threats.
-If the above guidelines for this section should feel confusing, i.e. regarding what is deliverable, just complete steps 1 and 3 here.
+
+- Buffer Overflow
+- SQL Injection (if and when we use a database implementation)
+- Forgery of a username and password (phishing takeovers) using an email or simply stolen data or credentials.
+- REST API data breach attempts (basically, by writing functioning code in the URL bar as input, you can get projects to output data in relation to 
+ whatever the REST API is using as JSON data or database data
+
 Threat Model for Project:  Local Kine Grinds
 https://drive.google.com/file/d/1B8A06_rEazYsbvt2x0UIfK1rKjRunnzL/view?usp=sharing
 
 C. IMPLEMENTATION
+
+PLEASE SEE THE README.MD FILE OF THIS PROJECT FOR INSTALLATION INSTRUCTIONS :) 
+
 Approved tools: 
 Compiler/ Tool
 Minimum Required Version and Switches/Options
@@ -94,23 +111,19 @@ Recommended Version 2021
 Uniforms
 Version 14.00.50727.42 Use /GS
  
- 
- 
- 
 ESLint
 Version 1.4 2015 release
  
- Used for static analysis
+Used for static analysis
+
 IntelliJ Professional Edition
 Version 203.7148.40 2021 build recommended
  
 2021 build or current version recommended
- Visual Studio Code or Eclipse also an option
+Visual Studio Code or Eclipse also an option
  
 Node.JS
 Version 12.18.4 release
- 
- 
  
 Deprecated/Unsafe Functions :
  
@@ -122,8 +135,7 @@ Meteor
 Meteor Application 0.02
  Meteor Application 1.12 or higher recommended
 https://snyk.io/test/npm/meteor
- 
- 
+
 Semantic UI React
 Version 0.56.11
 AND
@@ -136,8 +148,7 @@ Node.JS
 Version 15.7.0 release
 https://nodejs.org/api/deprecations.html
 Recommended version 12.18.4 release or higher
- DEPRECATED VERSION
- 
+DEPRECATED VERSION
  
 Static Analysis: 
 We have chosen ESLint for it’s debugging, spatial, and proprietary services to ensure code compatibility is being run at an organizational level.  
@@ -150,6 +161,3 @@ Version 1.4 2015 release
  
 Recommended Version:  2.0.3 or higher
  To run this specifically, type meteor npm run lint
- 
- 
- 
