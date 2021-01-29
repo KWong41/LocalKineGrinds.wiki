@@ -1,6 +1,5 @@
 Development Tools
 
-At this stage the only tools documented will be the selected development language and possibly an IDE but no other tools. You will add more tools in this section as we go.
 IntelliJ Professional edition, Github, Command Line/Terminal, Computer/Laptop, Javascript, HTML/CSS, React, Semantic UI, Node.JS
 
 B. REQUIREMENTS
