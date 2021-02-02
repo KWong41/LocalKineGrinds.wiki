@@ -1,1 +1,1 @@
-![](https://github.com/KWong41/LocalKineGrinds/blob/master/doc/UI_mockup.pdf)
+![Link to mock up page](https://github.com/KWong41/LocalKineGrinds/blob/master/doc/UI_mockup.pdf)
