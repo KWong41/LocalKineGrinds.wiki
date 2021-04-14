@@ -1,6 +1,6 @@
 ![Landing Page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/Landing%20Page.png)
 
-Home Page
+Welcome to the LocalKineGrinds wiki app page!
 
 This is an app that helps add your favorite anime into your profile.  This includes descriptions, ratings, genres of anime.  This app will help you develop your favorite tastes of anime! 
 
@@ -19,5 +19,8 @@ Ryota Seki - Project Management Developmental Cycle / Project Architecture / Tes
 Email:  ryotabs@hawaii.edu
 
 
+User Guide
 
-Welcome to the LocalKineGrinds wiki app page!
+1.  Please go to this link and download this project 
+This should be easy for the reader to follow
+Include some screen shots.
