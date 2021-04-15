@@ -4,6 +4,20 @@ Welcome to the LocalKineGrinds wiki app page!
 
 This is an app that helps add your favorite anime into your profile.  This includes descriptions, ratings, genres of anime.  This app will help you develop your favorite tastes of anime! 
 
+Features
+
+![Sign-in page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/Sign-in%20page.png)
+This is the sign-on page where you can sign in with your own unique username and password to create an account
+
+![Front Page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/Front%20Page.png)
+After you create an account, this page will display on your screen showing the various options of navigation you may use
+
+![Add Anime Page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/Add%20anime%20page.png)
+Adding an anime is as easy as 1,2,3!  
+![My anime collection page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/My%20anime%20collection%20page.png)
+
+![Matching Page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/Matching%20page.png)
+
 Contact Us
 
 Kevin Wong - Front-End / Back-End development
