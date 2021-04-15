@@ -13,10 +13,13 @@ This is the sign-on page where you can sign in with your own unique username and
 After you create an account, this page will display on your screen showing the various options of navigation you may use
 
 ![Add Anime Page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/Add%20anime%20page.png)
-Adding an anime is as easy as 1,2,3!  
+Adding an anime is as easy as 1,2,3!  Just fill in the form and click on submit and you have an anime added.
+
 ![My anime collection page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/My%20anime%20collection%20page.png)
+This page displays your anime collection
 
 ![Matching Page](https://github.com/KWong41/LocalKineGrinds/blob/master/app/public/images/Matching%20page.png)
+This page displays the matching between different users
 
 Contact Us
 
