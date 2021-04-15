@@ -21,6 +21,9 @@ Email:  ryotabs@hawaii.edu
 
 User Guide
 
-1.  Please go to this link and download this project 
+1.  Please go to this link and download the app [here](https://github.com/KWong41/LocalKineGrinds) 
+
+2.  Open a terminal (Mac OS) or command line (Windows OS)
+
 This should be easy for the reader to follow
 Include some screen shots.
