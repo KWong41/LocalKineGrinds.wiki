@@ -25,5 +25,19 @@ User Guide
 
 2.  Open a terminal (Mac OS) or command line (Windows OS)
 
+3.  Navigate your terminal to the app directory of this project
+
+4.  invoke the command meteor npm install
+
+5.  Wait for the installation for this package to finish
+
+6.  Invoke the command meteor npm run start
+
+7.  Wait for the application to finish loading
+
+8.  click on or copy and paste the local host url into your browser of your choice
+
+9.  Log-on to the application and enjoy!
+
 This should be easy for the reader to follow
 Include some screen shots.
